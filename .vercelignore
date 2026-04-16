@@ -1,0 +1,23 @@
+# Discord bots - these run on VPS, not Vercel
+discord-bot/
+mass-messaging-bot/
+
+# Test files - not needed in production
+test-*.js
+debug-*.js
+find-chat-id.js
+get-chat-id.js
+
+# Database setup - not needed in production
+supabase/migrations/
+supabase/seed.sql
+
+# Documentation - not needed in production
+*.md
+CYBRANCEE_DEPLOYMENT.md
+DOWNLOAD_CHECKLIST.md
+PROJECT_SETUP.md
+SETUP_GUIDE.md
+SUPABASE_SETUP.md
+
+

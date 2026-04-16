@@ -1,0 +1,8 @@
+# Supabase
+.branches
+.temp
+
+# dotenvx - NOT IGNORED (user wants all envs in repo)
+# .env.keys
+# .env.local
+# .env.*.local

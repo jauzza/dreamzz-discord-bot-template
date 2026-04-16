@@ -1,0 +1,30 @@
+{
+  "name": "dreamzz-discord-bot",
+  "version": "1.0.0",
+  "description": "Discord bot for dreamzz premium verification",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.22.1",
+    "@supabase/supabase-js": "^2.39.0",
+    "dotenv": "^17.2.1",
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "verification",
+    "premium",
+    "supabase"
+  ],
+  "author": "dreamzz",
+  "license": "MIT"
+}

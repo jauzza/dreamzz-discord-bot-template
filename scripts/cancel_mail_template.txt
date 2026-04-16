@@ -1,0 +1,25 @@
+Dear Client,
+
+Our sincere apologies for the difficulty you’ve experienced when trying to cancel your subscription.
+
+Unfortunately, the company we hired to handle our customer support did not perform as expected and failed to properly assist our clients. We truly regret this situation and understand how frustrating this must have been for you.
+
+To cancel your subscription, please follow these steps:
+
+1. Go to the following link:
+   https://billing.stripe.com/p/login/YOUR_PORTAL_LINK
+
+2. Enter the email address you used for your payment (the one where your monthly receipts are sent).
+
+3. Log in to your client area.
+
+4. You will receive a login link via email. Open it and access your account.
+
+5. Once inside, simply click the button that says "Cancel Subscription."
+
+Regarding refunds, we will be launching a new portal later this week where you will be able to request and manage refunds easily.
+
+Once again, our sincere apologies for the inconvenience, and thank you for your patience.
+
+Kind regards,
+Phouse team
